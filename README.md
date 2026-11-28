@@ -12,7 +12,7 @@ As principais ferramentas utilizadas foram:
 
 ## 2. Teste de Brute Force em Serviço FTP
 
-Para este teste, foi utilizado o sistema operacional Metasploitable 2, que possui vulnerabilidades intencionalmente implementadas para fins educacionais e de treinamento em segurança da informação. Tanto o Kali Linux quanto o Metasploitable 2 foram executados em máquinas virtuais utilizando o Oracle VirtualBox.
+Para este teste, foi utilizado o Metasploitable 2, que possui vulnerabilidades intencionalmente implementadas para fins educacionais e de treinamento em segurança da informação. Tanto o Kali Linux quanto o Metasploitable 2 foram executados em máquinas virtuais utilizando o Oracle VirtualBox.
 
 O objetivo do experimento é simular um cenário em que um servidor FTP, especialmente um que utilize versões antigas ou configurações inseguras, esteja vulnerável a tentativas de acesso não autorizado. Para isso, serão verificadas as portas disponíveis, identificados os serviços em execução e realizadas tentativas de autenticação utilizando a ferramenta Medusa.
 
